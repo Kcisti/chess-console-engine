@@ -21,7 +21,7 @@
 ## 🚀 Getting Started
 
 ### Prerequisites
-You need a C compiler (like `gcc`) installed on your system.
+You need a C compiler (like `gcc`) installed on your system. If you would like to use any other compiler, you will need to edit the Makefile to accommodate.
 
 ### Compilation
 Clone the repository and compile the source code:
@@ -29,4 +29,11 @@ Clone the repository and compile the source code:
 ```bash
 git clone [https://github.com/Kcisti/chess-console-engine.git](https://github.com/Kcisti/chess-console-engine.git)
 cd chess-console-engine
-gcc main.c -o chess-engine
+make
+```
+
+Clean the repository of the compiled executable:
+
+```bash
+make clean
+```
